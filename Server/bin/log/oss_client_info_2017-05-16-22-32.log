@@ -1,0 +1,2 @@
+mdate,mtime,uuid,cpuArchitecture,isDebugger,language,os,playerType,screenDPI,screenResolutionX,screenResolutionY,touchscreenType,version,font
+2017-05-16 22:32:02,1494948722,"591ae1c7bac73b28d0000125","x86",0,"en","Windows 7","PlugIn",72,1366,768,"none","WIN 25,0,0,171",31

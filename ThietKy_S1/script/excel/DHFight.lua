@@ -1,0 +1,6 @@
+(function()Base={
+[1]={maxFloor=5,bornAreaID={10,10,10,10},floorTime={{270,540,810,1080},{540,810,1080},{810,1080},{1080}},rankJumpFloor={10,5,3,1},floorCollectData={[2]={3015701},[3]={3015702},[4]={3015703},[5]={3015704}},reviveAddBufID={31027},enterAddBufID={31027},dieAddBufID={31028,31029,31030},dieAddBufCount=5,addExpTime=5,comboKillTime=10,noDieComboKillMaxNum=25,breakNoDieComboKill=5,noDieComboMsg={[3]={"%s nhất nhân chi hạ, hoàn thành %s"},[5]={"%s không ai càn được, hoàn thành %s"},[10]={"%s vạn phu mạc địch, hoàn thành %s"},[15]={"%s được Vũ Thần Phụ Thể, hoàn thành %s"},[20]={},[100]={"%s được Vũ Thần Phụ Thể, hoàn thành %s"}},humanReliveTime=10,kingMsgCD=30,kingMsg={"Ai dám cùng ta so tài","Kiếm chỉ thiên hạ, cầu nhất bại","Aida, Cao thủ tịch mịch a!"}}}end)();
+(function()Income={
+[1]={killHumanAddV3=10,boxItemAddV3=50,rankKillAddV3={[1]=10}}}end)();
+(function()Reward={
+[1]={jumpFloorReward={{12140,"Quà Đấu Trường Tầng 2"},{12141,"Quà Đấu Trường Tầng 3"},{12142,"Quà Đấu Trường Tầng 4"},{12143,"Quà Đấu Trường Tầng 5"}},joinReward={{12139,1,0}},v3Reward={{300,{{12148,1,0}}},{500,{{12149,1,0}}},{1000,{{12150,1,0}}},{1800,{{12151,1,0}}}}}}end)();

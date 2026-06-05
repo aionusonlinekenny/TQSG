@@ -1,0 +1,7 @@
+
+
+
+
+COPY_FIND = 1
+ACT_FIND = 2
+EXP_FIND = 3

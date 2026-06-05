@@ -1,0 +1,44 @@
+
+--每增加一个面板枚举，需要修改 /doc/Item.xlsx -->面板定义标签页
+
+PANEL_ROLE = 1			--//角色面板 
+PANEL_BAG = 2			--//背包面板 
+PANEL_MOUNT = 3			--//坐骑面板
+PANEL_WEAPON = 4		--//神兵面板
+REFINE_STRENGTH = 5		--//强化界面
+REFINE_UPGRADE = 6		--//锻造 升阶
+REFINE_IMPROVE = 7		--//锻造 提品
+REFINE_GEM = 8			--//锻造 宝石
+REFINE_WASH = 9			--//洗练界面
+REFINE_COMPOSE = 10		--//合成界面
+SELF_COPY = 11			--//副本大厅单人副本界面
+TEAM_COPY = 12			--//副本大厅组队副本界面
+GET_TEAM = 13			--//匹配队伍界面(组队副本)
+COPY_PATA = 14			--//副本大厅过关斩将界面
+COPY_WUSHUANG = 15		--//副本大厅无双战域界面
+WELFARE = 16			--//福利大厅界面
+WELFARE_ACT = 17		--//活跃大奖界面
+WELFARE_DENGLU = 18		--//登录豪礼界面
+WELFARE_SIGN = 19		--//每日签到界面签到按钮
+WELFARE_INVECT = 20		--//投资界面
+WELFARE_ONLINE = 21		--//在线奖励界面
+WELFARE_FIND = 22		--//锦囊寻宝界面
+PANEL_BOUNT = 23		--//悬赏界面
+PANEL_YUKA = 24			--//至尊月卡界面
+PANEL_RONGLIAN = 25		--//元宝熔炼
+PANEL_ZB = 26			--//珍宝商店
+PANEL_FRIEND = 27		--//好友界面
+PANEL_MAIL = 28			--//邮件面板
+PANEL_DAY_DELTA = 29	--//每日首充
+PANEL_FIRST_DELTA = 30	--//首充
+PANEL_VIP = 31			--//vip面板
+PANEL_RANK = 32			--//排行榜
+PANEL_PET = 33			--//神将
+PANEL_FAMILY = 34		--//军团面板
+PANEL_WELFARE_CARD = 35 --//卡号兑换
+PANEL_BOSS = 36			--//世界BOSS
+PANEL_ACTIVITY = 37		--//每日活动
+PANEL_BROADPANEL = 38	--//传音面板
+PANEL_KAIFU = 39		--//开服盛典
+PANEL_SHOP = 40			--//商城
+PANEL_ARENA = 41		--//竞技场

@@ -1,0 +1,97 @@
+(function()actValue={
+[1]={name=[[Nhiệm Vụ Ngày]],type=[[daily_task]],param={},rewardDesc=[[]],maxCnt=15,valuePerCnt=2,cmd=[[clickTaskGuide]],args={},lv=37,sortIndex=1,yuanbao=15},
+[2]={name=[[Nhiệm Vụ Thưởng]],type=[[bounty_task]],param={},rewardDesc=[[]],maxCnt=15,valuePerCnt=2,cmd=[[open]],args={23},lv=32,sortIndex=2,yuanbao=15},
+[3]={name=[[Hoàng Cân Chi Loạn]],type=[[copy]],param={8000},rewardDesc=[[]],maxCnt=3,valuePerCnt=10,cmd=[[open]],args={12},lv=33,sortIndex=3,yuanbao=15},
+[4]={name=[[Vô Song Chiến Vực]],type=[[copy]],param={7001,7011,7021},rewardDesc=[[]],maxCnt=4,valuePerCnt=8,cmd=[[open]],args={15},lv=35,sortIndex=4,yuanbao=16},
+[5]={name=[[Qua Ải Trảm Tướng]],type=[[copy]],param={408},rewardDesc=[[]],maxCnt=1,valuePerCnt=15,cmd=[[open]],args={14},lv=36,sortIndex=5,yuanbao=8},
+[6]={name=[[Hạ Bì Chi Chiến]],type=[[copy]],param={5001},rewardDesc=[[]],maxCnt=2,valuePerCnt=10,cmd=[[open]],args={12},lv=40,sortIndex=6,yuanbao=10},
+[7]={name=[[Bảo Vệ Tân Dã]],type=[[copy]],param={6001},rewardDesc=[[]],maxCnt=2,valuePerCnt=10,cmd=[[open]],args={12},lv=35,sortIndex=7,yuanbao=10},
+[24]={name=[[Thảo Phạt Lạc Dương]],type=[[copy]],param={9000},rewardDesc=[[]],maxCnt=2,valuePerCnt=10,cmd=[[open]],args={12},lv=45,sortIndex=8,yuanbao=10},
+[8]={name=[[Hoàng Thành Phạt Đổng]],type=[[copy]],param={},rewardDesc=[[]],maxCnt=2,valuePerCnt=10,cmd=[[open]],args={3},lv=150,sortIndex=24,yuanbao=10},
+[9]={name=[[BOSS Thế Giới]],type=[[]],param={},rewardDesc=[[]],maxCnt=3,valuePerCnt=10,cmd=[[open]],args={36},lv=30,sortIndex=9,yuanbao=15},
+[10]={name=[[Kinh Châu Tranh Đoạt]],type=[[]],param={},rewardDesc=[[]],maxCnt=2,valuePerCnt=10,cmd=[[open]],args={37},lv=40,sortIndex=10,yuanbao=10},
+[11]={name=[[Võ Thánh Thí Luyện]],type=[[]],param={},rewardDesc=[[]],maxCnt=1,valuePerCnt=10,cmd=[[open]],args={37},lv=35,sortIndex=11,yuanbao=5},
+[12]={name=[[Hạn Thì Hoạt Động 4]],type=[[]],param={},rewardDesc=[[]],maxCnt=1,valuePerCnt=10,cmd=[[open]],args={3},lv=150,sortIndex=12,yuanbao=5},
+[13]={name=[[Đấu Trường Mỗi Ngày]],type=[[]],param={},rewardDesc=[[]],maxCnt=5,valuePerCnt=4,cmd=[[open]],args={3},lv=150,sortIndex=13,yuanbao=10},
+[14]={name=[[Hộ Tống Mỗi Ngày]],type=[[]],param={},rewardDesc=[[]],maxCnt=3,valuePerCnt=8,cmd=[[open]],args={3},lv=150,sortIndex=14,yuanbao=12},
+[15]={name=[[Vi Đoan Đăng Lục]],type=[[]],param={},rewardDesc=[[]],maxCnt=1,valuePerCnt=10,cmd=[[open]],args={3},lv=150,sortIndex=15,yuanbao=5},
+[16]={name=[[Quân Tư Quyên Hiến]],type=[[family_give]],param={},rewardDesc=[[]],maxCnt=1,valuePerCnt=15,cmd=[[open]],args={34},lv=25,sortIndex=16,yuanbao=8},
+[17]={name=[[Quân Kỳ Quyên Hiến]],type=[[family_flag]],param={},rewardDesc=[[]],maxCnt=1,valuePerCnt=15,cmd=[[open]],args={34},lv=25,sortIndex=17,yuanbao=8},
+[18]={name=[[Nhiệm Vụ Quân Đoàn]],type=[[]],param={},rewardDesc=[[]],maxCnt=10,valuePerCnt=2,cmd=[[open]],args={3},lv=150,sortIndex=18,yuanbao=10},
+[19]={name=[[Hiệp Trợ Tụ Bảo]],type=[[help_yuanbao]],param={},rewardDesc=[[]],maxCnt=1,valuePerCnt=5,cmd=[[open]],args={25},lv=30,sortIndex=19,yuanbao=3},
+[20]={name=[[Anh Hùng Mô Bái]],type=[[hero]],param={},rewardDesc=[[]],maxCnt=10,valuePerCnt=2,cmd=[[open]],args={32},lv=35,sortIndex=20,yuanbao=10},
+[21]={name=[[Quang Cố Thương Thành]],type=[[shop]],param={},rewardDesc=[[]],maxCnt=3,valuePerCnt=10,cmd=[[open]],args={40},lv=10,sortIndex=21,yuanbao=15},
+[22]={name=[[Cẩm Nang Tầm Bảo]],type=[[find_cowry]],param={},rewardDesc=[[]],maxCnt=3,valuePerCnt=5,cmd=[[open]],args={22},lv=30,sortIndex=22,yuanbao=8},
+[23]={name=[[Tụ Bảo Bồn]],type=[[yuanbao]],param={},rewardDesc=[[]],maxCnt=1,valuePerCnt=10,cmd=[[open]],args={25},lv=30,sortIndex=23,yuanbao=5}}end)();
+(function()dailyAct={
+boss1={actType=2,name=[[Hạ Hầu Đôn]],copyId=0,icon=2,thumb=1000,startDate={},endDate={},interval=1,openDay=0,dayWed={},startTime={[12]={[30]=1}},show=1,desc1=[[<font color='#FFFFCC'>Hạ Hầu Đôn, tự nguyên làm cho, bái quốc tiếu nhân, Tào Ngụy khai quốc người có công lớn, hán hướng khai quốc công thần chi nhất hạ hầu anh hậu đại. Tào Tháo khởi binh, Hạ Hầu Đôn là này sớm nhất tướng lãnh chi nhất. Nhiều lần vì Tào Tháo trấn thủ phía sau, từng dẫn quân dân chặn rất thọ nước sông, trúc pha đường tưới đồng ruộng, sứ dân chúng chịu ích, công huân lớn lao.</font>]],desc2=[[]],handler=[[]],middle=0,middleDay=1},
+boss2={actType=2,name=[[Chu Du]],copyId=0,icon=3,thumb=1000,startDate={},endDate={},interval=1,openDay=0,dayWed={},startTime={[21]={[30]=2}},show=1,desc1=[[<font color='#FFFFCC'>Chu Du, tự công cẩn, lư giang thư thành nhân, bề ngoài phong tư anh phát, tinh thông âm luật, tùy tôn sách bình định Giang Đông sau, Chu Du nhâm thuỷ quân đô đốc. Xích Bích chi chiến dùng hỏa công chi kế đại phá Tào Tháo, trở thành thiên cổ giai thoại.</font>]],desc2=[[]],handler=[[]],middle=0,middleDay=1},
+shuangbei={actType=1,name=[[Phụ Bản X2]],copyId=0,icon=1,thumb=1,startDate={},endDate={},interval=1,openDay=0,dayWed={},startTime={[11]={[0]=4}},show=1,desc1=[[<font color='#FFFFCC'>Các vị anh hùng hãy mau lên ngựa ra sa trường, anh dũng giết địch, kiến công lập nghiệp, bảo vệ đất nước!</font>
+    <font color='#00FFFF'>Nhắc nhở: Mỗi ngày 3 thời điểm, trong thời gian HĐ kích sát tất cả kẻ địch dã ngoại sẽ nhận được thưởng EXP x2.</font>]],desc2=[[]],handler=[[]],middle=0,middleDay=1},
+wushengshilianchang={actType=13,name=[[Võ Thánh Thí Luyện]],copyId=410,icon=1,thumb=2,startDate={},endDate={},interval=1,openDay=0,dayWed={},startTime={[15]={[0]=5}},show=1,desc1=[[<font color='#FFFFCC'>Võ Thánh hiển vinh, cùng ai tranh đấu, các vị anh hùng muốn cường mạnh đã luyện tập khắc khổ, khiêu chiến với kẻ mạnh, chỉ có trải qua nhiều khảo nghiệm mới có thể lập nghiệp trong thời loạn.</font>
+    <font color='#00FFFF'>Nhắc nhở: Thí luyện đánh bại kẻ địch sẽ nhận được rất nhiều chiến công và EXP, lập đội khiêu chiến.</font>]],desc2=[[]],handler=[[]],middle=0,middleDay=1},
+jingzhouzhengduozhan={actType=14,name=[[Kinh Châu Tranh Đoạt]],copyId=411,icon=1,thumb=3,startDate={},endDate={},interval=1,openDay=0,dayWed={[2]=1,[4]=1,[6]=1},startTime={[20]={[0]=6},[21]={[0]=6}},show=1,desc1=[[<font color='#FFFFCC'>Kinh Châu nơi, binh gia tất tranh, Tào Tháo tự mình dẫn đại quân nam hạ, lại ngộ đóng ở nơi đây Lưu Bị, song phương sinh tử quyết đấu!</font>
+    <font color='#00FFFF'>Nhắc nhở: Thông qua chiếm lĩnh trung ương cứ điểm, đánh chết BOSS, trình lương thảo khả gia tăng đã phương viện quân giá trị, viện quân giá trị rất cao giả đem thắng lợi.</font>
+    <font color='#00FF00'>Thời gian HĐ: Thứ 2, 4, 6, CN hàng tuần.</font>]],desc2=[[]],handler=[[]],middle=1,middleDay=5},
+zhidouqunxiong={actType=15,name=[[Đấu Trí Quần Hùng]],copyId=414,icon=5,thumb=4,startDate={},endDate={},interval=1,openDay=0,dayWed={},startTime={[12]={[0]=7}},show=1,desc1=[[<font color='#FFFFCC'>Ở đây không có nguy hiểm của mưa đao bão tên, nếu có cũng chỉ là sự tranh đấu của trí tuệ và sự từng trải, hãy thể hiện tài hoa của bạn đi!</font>
+    <font color='#00FFFF'>Nhắc nhở: Nếu cảm thấy hỏi đáp quá đơn giản rồi, đừng ngại dùng kỹ năng hỏi đáp để trêu bạn đồng hành, hihi!</font>]],desc2=[[]],handler=[[]],middle=1,middleDay=1},
+panjunbaodong={actType=16,name=[[Du Tộc Xâm Nhập]],copyId=0,icon=6,thumb=5,startDate={},endDate={},interval=1,openDay=0,dayWed={},startTime={[19]={[0]=8}},show=1,desc1=[[<font color='#FFFFCC'>Trong chiến trường Võ Lăng, Tân Dã, ngoại thành Tân Dã xuất hiện rất nhiều quân Du Tộc, tiêu diệt chúng sẽ nhận được điểm Quân Đoàn, đồng thời nhận được EXP Quân Đoàn và cống hiến cá nhân.</font>
+    <font color='#00FFFF'>Nhắc nhở: Khi kết thúc hoạt động, Quân Đoàn có điểm xếp top 5 sẽ nhận được thêm phần thưởng.</font>]],desc2=[[]],handler=[[]],middle=0,middleDay=1},
+gumutangxian={actType=17,name=[[Thám Hiểm Cổ Mộ]],copyId=9004,icon=7,thumb=6,startDate={},endDate={},interval=1,openDay=0,dayWed={},startTime={[13]={[0]=9},[22]={[0]=9}},show=1,desc1=[[<font color='#FFFFCC'>Ngôi mộ Tinh Vương trong núi bị mãnh hổ chiếm làm hang ổ, tương truyền bất cứ ai vào cũng không thể ra được, khiến cho ai cũng khiếp sợ, để diệt trừ họa này, các tướng sĩ đã dũng cảm xông vào cổ mộ.</font>
+    <font color='#00FFFF'>Nhắc nhở: Mỗi này nhiều nhất có thể khiêu chiến 2 lần.</font>
+    <font color='#FF0000'>Đề cử lực chiến 15000, lập đội để khiêu chiến.]],desc2=[[]],handler=[[]],middle=0,middleDay=1},
+tieqizhengfeng={actType=18,name=[[Thiết Kỵ Tranh Phong]],copyId=417,icon=8,thumb=7,startDate={},endDate={},interval=1,openDay=0,dayWed={[2]=1,[4]=1,[6]=1},startTime={[16]={[0]=10},[20]={[40]=10}},show=1,desc1=[[<font color='#FFFFCC'>Lộ xa biết mã lực, thiết kỵ dũng tranh phong: các vị dũng sĩ các vị tướng quân, nơi này liền là các ngươi bày ra kỹ càng cưỡi ngựa địa phương, bôn chạy đi, thiếu niên lang!</font>
+    <font color='#00FFFF'>Nhắc nhở: Đi trăm dặm giả bán cho chín mươi, tới chung điểm tất có thu hoạch, cũng không nên bỏ dở nửa chừng yêu.</font>
+    <font color='#00FF00'>Thời gian HĐ: Thời gian HĐ: Thứ 2, 4, 6, CN hàng tuần.</font>]],desc2=[[]],handler=[[]],middle=0,middleDay=1},
+dahangedouchang={actType=19,name=[[Đại Hán Cách Đấu]],copyId=419,icon=9,thumb=8,startDate={},endDate={},interval=1,openDay=0,dayWed={[1]=1,[3]=1,[5]=1,[7]=1},startTime={[21]={[0]=11}},show=1,desc1=[[<font color='#FFFFCC'>Biên giới chiến sự lại xảy ra, để bảo vệ biên cương, diệt trừ giặc, thiên tử Đại Hán đã mở Đại Hán Cách Đấu để chiêu mộ dũng sĩ, tới đi, để chúng ta cùng đánh một trận sảng khoái!</font>
+    <font color='#00FF00'>Thời gian HĐ: Thứ 3, 5, 7 hàng tuần.</font>]],desc2=[[]],handler=[[]],middle=1,middleDay=5},
+caochuanjiejian={actType=20,name=[[Thuyền Cỏ Mượn Tên]],copyId=425,icon=10,thumb=9,startDate={},endDate={},interval=1,openDay=0,dayWed={[1]=1,[3]=1,[5]=1,[7]=1},startTime={[20]={[30]=12}},show=1,desc1=[[<font color='#FFFFCC'>Xích Bích vừa khéo gặp ngày có sương, gió đông lại nổi lên, thiên thời địa lợi, các vị anh hùng hãy mau mang thuyền cỏ tới mượn tên, Đại Đô Đốc tất sẽ trọng thưởng!</font>
+    <font color='#00FF00'>Nhắc nhở: 1.Sau khi hoạt động mở 5 phút sẽ không thể vào chiến trường; 2.Thời gian HĐ có thể hồi sinh lực nhờ Kim Sang Dược.</font>
+    <font color='#00FF00'>Thời gian HĐ: Thứ 3, 5, 7 hàng tuần.</font>]],desc2=[[]],handler=[[]],middle=1,middleDay=5}}end)();
+(function()dailyActRule={
+[1]={beginbefore=5,gap=25,cmd=[[]],condition={[1]=35},args={[7]=416,[2]=1000001,[3]=1114,[4]=1,[5]=2388,[6]=1134},item={[2]={{12053,1,0},{11013,1,0},{10999,1,0},{11001,1,0},{10155,1,0},{11102,1,0},{11022,1,0},{11012,1,0}},[3]={{12086,1,0,1},{12087,1,0,1},{12088,1,0,1},{12095,1,0,1}},[4]={{12096,1,0,1}},[5]={{12126,1,0,1},{12127,1,0,1},{12128,1,0,1},{12129,1,0,1}}},broadcast=1,join=1,noclearWhenEnd=0},
+[2]={beginbefore=5,gap=25,cmd=[[]],condition={[1]=35},args={[7]=416,[2]=1000002,[3]=1116,[4]=2,[5]=2388,[6]=1134},item={[2]={{12053,1,0},{11013,1,0},{10999,1,0},{11001,1,0},{10155,1,0},{11102,1,0},{11022,1,0},{11031,1,0}},[3]={{12089,1,0,1},{12090,1,0,1},{12091,1,0,1},{12095,1,0,1}},[4]={{12097,1,0,1}},[5]={{12126,1,0,1},{12127,1,0,1},{12128,1,0,1},{12129,1,0,1}}},broadcast=1,join=1,noclearWhenEnd=0},
+[4]={beginbefore=5,gap=60,cmd=[[]],condition={[1]=35},args={},item={[1]={{10001,1,0}}},broadcast=1,join=0,noclearWhenEnd=0},
+[5]={beginbefore=5,gap=20,cmd=[[]],condition={[1]=35},args={[7]=410},item={[1]={{10001,1,0},{10005,1,0}}},broadcast=1,join=1,noclearWhenEnd=0},
+[6]={beginbefore=5,gap=20,cmd=[[]],condition={[1]=40},args={[7]=411},item={[1]={{10001,1,0},{10006,1,0},{11001,1,0},{11029,1,0},{11052,1,0},{11314,1,0},{11315,1,0}}},broadcast=1,join=1,noclearWhenEnd=0},
+[7]={beginbefore=5,gap=20,cmd=[[]],condition={[1]=33},args={[7]=414},item={[1]={{10007,1,0},{10001,1,0},{10002,1,0}}},broadcast=1,join=1,noclearWhenEnd=0},
+[8]={beginbefore=5,gap=25,cmd=[[]],condition={[1]=37},args={[1]=2200},item={[1]={{10006,1,0},{10001,1,0},{10008,1,0},{10009,1,0},{12119,1,0}}},broadcast=1,join=1,noclearWhenEnd=0},
+[9]={beginbefore=5,gap=20,cmd=[[]],condition={[1]=40},args={[2]=9004002,[7]=9004},item={[1]={{10401,1,0},{11321,1,0},{11029,1,0},{11030,1,0},{11200,1,0},{11012,1,0}}},broadcast=1,join=1,noclearWhenEnd=1},
+[10]={beginbefore=5,gap=10,cmd=[[]],condition={[1]=35},args={[7]=417},item={[1]={{11000,1,0},{11351,1,0},{11352,1,0},{11300,1,0},{10001,1,0}}},broadcast=1,join=1,noclearWhenEnd=0},
+[11]={beginbefore=5,gap=20,cmd=[[]],condition={[1]=40},args={[7]=419},item={[1]={{10513,1,0},{10514,1,0},{10501,1,0},{10502,1,0},{10503,1,0},{10331,1,0},{10332,1,0},{10336,1,0},{10337,1,0},{10338,1,0}}},broadcast=1,join=1,noclearWhenEnd=0},
+[12]={beginbefore=5,gap=15,cmd=[[]],condition={[1]=33},args={[7]=425},item={[1]={{11606,1,0},{11353,1,0},{11314,1,0},{10501,1,0},{11200,1,0},{10402,1,0},{10001,1,0},{10002,1,0}}},broadcast=1,join=1,noclearWhenEnd=0}}end)();
+(function()wildboss={
+wildboss1={actType=12,name=[[Ngụy Duyên]],icon=1,thumb=1,condition={[1]=40},args={[1]=3001,[2]=3000102,[3]=1176,[4]=3,[5]=1601,[6]=1112},isopen=0,timesplit=10800,item={[1]={{11101,1,0},{12052,1,0},{12051,1,0},{11000,1,0},{11001,1,0},{11015,1,0},{11011,1,0},{11012,1,0},{11031,1,0},{12107,1,0}},[4]={{12310,1,0,1}}},broadcast=1,join=1,desc1=[[]],handler=[[]]},
+wildboss2={actType=12,name=[[Cam Ninh]],icon=1,thumb=1,condition={[1]=50},args={[1]=3002,[2]=3000103,[3]=1178,[4]=1,[5]=1248,[6]=722},isopen=0,timesplit=14400,item={[1]={{11101,1,0},{12052,1,0},{12051,1,0},{11000,1,0},{11001,1,0},{11015,1,0},{11011,1,0},{11012,1,0},{11031,1,0},{12107,1,0}},[4]={{12311,1,0,1}}},broadcast=1,join=1,desc1=[[]],handler=[[]]},
+wildboss3={actType=12,name=[[Tử Hoảng]],icon=1,thumb=1,condition={[1]=60},args={[1]=3003,[2]=3000104,[3]=1182,[4]=2,[5]=2614,[6]=462},isopen=0,timesplit=21600,item={[1]={{11101,1,0},{12052,1,0},{12051,1,0},{10996,1,0},{11001,1,0},{10015,1,0},{11011,1,0},{11012,1,0},{11013,1,0},{12107,1,0}},[4]={{12312,1,0,1}}},broadcast=1,join=1,desc1=[[]],handler=[[]]},
+wildboss4={actType=12,name=[[Chúc Dung]],icon=1,thumb=1,condition={[1]=70},args={[1]=3012,[2]=3000105,[3]=1192,[4]=4,[5]=1543,[6]=1523,[8]=1193},isopen=0,timesplit=21600,item={[1]={{11101,1,0},{12052,1,0},{12051,1,0},{10999,1,0},{11001,1,0},{11019,1,0},{11011,1,0},{11012,1,0},{11013,1,0},{12107,1,0}},[4]={{12313,1,0,1}}},broadcast=1,join=1,desc1=[[]],handler=[[]]},
+wildboss5={actType=12,name=[[Mạnh Hoạch]],icon=1,thumb=1,condition={[1]=80},args={[1]=3100,[2]=3000106,[3]=1227,[4]=5,[5]=1538,[6]=1567},isopen=0,timesplit=21600,item={[1]={{11101,1,0},{12052,1,0},{12051,1,0},{10999,1,0},{11001,1,0},{11019,1,0},{11011,1,0},{11012,1,0},{11013,1,0},{12107,1,0}},[4]={{12305,1,0,1}}},broadcast=1,join=1,desc1=[[]],handler=[[]]}}end)();
+(function()openServerAct={
+meirihaoli={actType=3,name=[[Hào Lễ Mỗi Ngày]],icon=0,thumb=0,opentime_type=1,lasttime=7,desc1=[[<font color='#FFFFFF'>Hoạt động thời gian nội</font><font color='#FF00FF'> mỗi ngày</font> luy kế sung giá trị nguyên bảo sổ đạt chỉ định mức có thể lĩnh siêu cấp hào lễ!]],handler=[[]]},
+zhenpingqianggou={actType=10,name=[[Trân Phẩm Thưởng Cấu]],icon=0,thumb=0,opentime_type=1,lasttime=7,desc1=[[<font color='#FFFFFF'>Hoạt động thời gian nội sắp xuất hiện thụ số lượng trân phẩm, dục cấu nhanh chóng! Vượt qua hạn cấu số lần sau đem không thể tái mua!</font>]],handler=[[]]},
+dengjibiping={actType=4,name=[[Đẳng Cấp So Đấu]],icon=0,thumb=0,opentime_type=1,lasttime=2,desc1=[[<font color='#FFFFFF'>Hạn khi nhân vật cấp bậc so đấu tối cao giả đem đạt được trân quý thưởng cho, so đấu thời gian đạt chỉ định cấp bậc cũng khả lĩnh đối ứng thưởng cho!</font>]],handler=[[]]},
+tieqibiping={actType=5,name=[[Thiết Kỵ So Đấu]],icon=0,thumb=0,opentime_type=1,lasttime=3,desc1=[[<font color='#FFFFFF'>Hạn khi tọa kỵ chiến lực so đấu tối cao giả đem đạt được trân quý thưởng cho, so đấu thời gian tọa kỵ đạt tới chỉ định chiến lực cũng khả lĩnh đối ứng thưởng cho!</font>]],handler=[[]]},
+shenbingbiping={actType=6,name=[[Thần Binh So Đấu]],icon=0,thumb=0,opentime_type=1,lasttime=4,desc1=[[<font color='#FFFFFF'>Hạn khi thần binh chiến lực so đấu tối cao giả đem đạt được trân quý thưởng cho, so đấu thời gian thần binh đạt tới chỉ định chiến lực cũng khả lĩnh đối ứng thưởng cho!</font>]],handler=[[]]},
+zhanlibiping={actType=7,name=[[Chiến Lực So Đấu]],icon=0,thumb=0,opentime_type=1,lasttime=5,desc1=[[<font color='#FFFFFF'>Hạn khi nhân vật chiến lực so đấu tối cao giả đem đạt được trân quý thưởng cho, so đấu thời gian nhân vật đạt tới chỉ định chiến lực cũng khả lĩnh đối ứng thưởng cho!</font>]],handler=[[]]},
+shenjiangbiping={actType=8,name=[[Thần Tướng So Đấu]],icon=0,thumb=0,opentime_type=1,lasttime=6,desc1=[[<font color='#FFFFFF'>Hạn khi thần tướng chiến lực so đấu tối cao giả đem đạt được trân quý thưởng cho, so đấu thời gian thần tướng đạt tới chỉ định chiến lực cũng khả lĩnh đối ứng thưởng cho!</font>]],handler=[[]]},
+wangzhezhengba={actType=9,name=[[Vương Giả Tranh Bá]],icon=0,thumb=0,opentime_type=1,lasttime=7,desc1=[[Khai phục 7 thiên nội tiến hành nhân vật chiến lực vương giả tranh phách, chiến lực đứng hàng thứ bảng <font color='#FF0000'>Đệ Nhất Danh</font> ngoạn gia đem khả đạt được trân bảo thưởng cho!]],handler=[[]]},
+zhizunchoujiang={actType=11,name=[[Chí Tôn Trừu Tưởng]],icon=0,thumb=0,opentime_type=1,lasttime=7,desc1=[[Mỗi luy kế tiêu phí mãn <font color='#00FFFF'>500 Vàng khóa</font> có thể miễn phí trừu thưởng 1 thứ, mỗi ngày nhiều nhất khả trừu <font color='#00FFFF'>10</font> thứ!]],handler=[[]]}}end)();
+(function()copy={
+[1]={mapID=8000,copyID=8000,vipAdd=[[]],vipTips=[[]],vipAddCost=50},
+[2]={mapID=5001,copyID=5001,vipAdd=[[xiapiCopy]],vipTips=[[VIP3 tăng 1 lần]],vipAddCost=50},
+[3]={mapID=9006,copyID=9006,vipAdd=[[mibaoCopy]],vipTips=[[VIP5 tăng 1 lần]],vipAddCost=50},
+[4]={mapID=6001,copyID=6001,vipAdd=[[huoshaoCopy]],vipTips=[[VIP4 tăng 1 lần]],vipAddCost=50},
+[5]={mapID=9000,copyID=9000,vipAdd=[[fabingCopy]],vipTips=[[VIP6 tăng 1 lần]],vipAddCost=50},
+[6]={mapID=9020,copyID=9020,vipAdd=[[huarongCopy]],vipTips=[[VIP7 tăng 1 lần]],vipAddCost=100}}end)();
+(function()bossAct={
+[1]={id=1,monsterID=6000701,thumb=3000,desc1=[[Thâm trong nước vương giả, một đôi hung mục đâm ra tinh hồng quang mang.]],desc2=[[Hàn thủy giao, thể hàn, tính thị huyết, toàn thân bị thật dày  màu lam vảy sở bao trùm, chúng nó theo đuổi là đối con mồi nhất kích tức giết khoái cảm, có thể thời gian dài ẩn núp ở thâm thủy đàm trung, bị này trành thượng mục tiêu không một may mắn thoát khỏi. Nếu không cẩn thận bính kiến, tốt nhất vẫn là tị mà xa chi.]],mapID=1003,item={{20040,1,4},{20042,1,4},{20037,1,4},{20038,1,4},{20039,1,4},{20044,1,4},{20045,1,4},{20048,1,4},{13368,1,0},{11078,1,0},{11079,1,0},{11080,1,0},{11081,1,0},{11226,1,0},{11001,1,0},{10038,1,0},{11032,1,0},{12707,1,0},{12701,1,0},{12201,1,0},{10018,1,0}},timeStr=[[Mỗi ngày 2:00, 6:00, 10:00, 14:00, 18:00, 22:00]],startTime={{hour=2,min=0},{hour=6,min=0},{hour=10,min=0},{hour=14,min=0},{hour=18,min=0},{hour=22,min=0}},pos={{661,382}},itemID=13009,itemID1=14001,nameColor=[[#FF00FF]]}}end)();
+(function()actValueReward={
+[1]={id=1,value=50,reward={{10052,1,1},{10030,5,1},{11020,1,1}}},
+[2]={id=2,value=100,reward={{10010,1,1},{10039,1,1},{11021,1,1}}},
+[3]={id=3,value=200,reward={{10004,50,1},{11010,5,1},{11021,1,1}}},
+[4]={id=4,value=250,reward={{12053,1,1},{11101,1,1},{11022,1,1}}},
+[5]={id=5,value=300,reward={{12082,1,1},{11000,10,1},{11022,2,1}}}}end)();
+(function()horseFight={
+[1]={rank=1,reward={12306,1},bufID=31023},
+[2]={rank=2,reward={12307,1},bufID=0},
+[3]={rank=6,reward={12308,1},bufID=0}}end)();

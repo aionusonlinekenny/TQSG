@@ -1,0 +1,29 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-82VEKRF
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+   DNS Suffix Search List. . . . . . : dynamic.ziggo.nl
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : dynamic.ziggo.nl
+   Description . . . . . . . . . . . : Realtek PCIe GBE Family Controller
+   Physical Address. . . . . . . . . : B8-AE-ED-FF-21-92
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::f15e:3ba2:1390:ee9b%13(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.178.11(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 14 August 2019 15:07:36
+   Lease Expires . . . . . . . . . . : 15 August 2019 15:07:36
+   Default Gateway . . . . . . . . . : 192.168.178.1
+   DHCP Server . . . . . . . . . . . : 192.168.178.1
+   DHCPv6 IAID . . . . . . . . . . . : 112766701
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-21-AA-73-D0-B8-AE-ED-FF-21-92
+   DNS Servers . . . . . . . . . . . : 89.101.251.228
+                                       89.101.251.229
+   NetBIOS over Tcpip. . . . . . . . : Enabled
